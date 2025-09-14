@@ -1,0 +1,8 @@
+flask
+torch
+torchvision
+requests
+streamlit
+Pillow
+tqdm
+numpy
